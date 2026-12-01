@@ -6,7 +6,8 @@
 
 I am a proactive and adaptable software engineer with experience in **full-stack development, backend systems, and enterprise software**. I enjoy building scalable applications, improving system reliability, and working with cross-functional teams to turn business requirements into practical software solutions.
 
-Currently working as an **SAP Packaged App Development Analyst at Accenture**, where I develop ABAP-based solutions and support enterprise systems across **Supply Chain and Finance modules**.
+Currently working as an **Architecture Senior Analyst at Accenture**, contributing to enterprise application development and delivery. My experience spans Java, SQL, XML, and SAP technologies, including backend development, enterprise integrations, and solutions supporting Supply Chain and Finance operations.
+
 
 ---
 
